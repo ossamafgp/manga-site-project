@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSM - منصة المانغا العربية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <span>OSM</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                <li><a href="#manga" class="nav-link">المانغا</a></li>
+                <li><a href="#categories" class="nav-link">التصنيفات</a></li>
+                <li><a href="#about" class="nav-link">عن الموقع</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-box" placeholder="ابحث عن مانغا...">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>اكتشف عالم المانغا</h1>
+            <p>منصتك المفضلة لقراءة أفضل سلاسل المانغا بجودة عالية</p>
+            <button class="cta-btn">ابدأ الآن</button>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Featured Manga Section -->
+    <section id="manga" class="featured-section">
+        <div class="container">
+            <h2 class="section-title">المانغا المميزة</h2>
+            <div class="manga-grid">
+                <!-- Manga Card 1 -->
+                <div class="manga-card">
+                    <div class="manga-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <span class="rating">⭐ 4.8</span>
+                    </div>
+                    <div class="manga-info">
+                        <h3>عنوان المانغا الأول</h3>
+                        <p class="author">المؤلف: فنان المانغا</p>
+                        <p class="description">وصف قصير للمانغا يظهر هنا...</p>
+                        <div class="manga-footer">
+                            <span class="chapters">الفصول: 150</span>
+                            <button class="read-btn">اقرأ الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manga Card 2 -->
+                <div class="manga-card">
+                    <div class="manga-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <span class="rating">⭐ 4.9</span>
+                    </div>
+                    <div class="manga-info">
+                        <h3>عنوان المانغا الثاني</h3>
+                        <p class="author">المؤلف: فنان المانغا</p>
+                        <p class="description">وصف قصير للمانغا يظهر هنا...</p>
+                        <div class="manga-footer">
+                            <span class="chapters">الفصول: 200</span>
+                            <button class="read-btn">اقرأ الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manga Card 3 -->
+                <div class="manga-card">
+                    <div class="manga-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <span class="rating">⭐ 4.7</span>
+                    </div>
+                    <div class="manga-info">
+                        <h3>عنوان المانغا الثالث</h3>
+                        <p class="author">المؤلف: فنان المانغا</p>
+                        <p class="description">وصف قصير للمانغا يظهر هنا...</p>
+                        <div class="manga-footer">
+                            <span class="chapters">الفصول: 180</span>
+                            <button class="read-btn">اقرأ الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manga Card 4 -->
+                <div class="manga-card">
+                    <div class="manga-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <span class="rating">⭐ 4.6</span>
+                    </div>
+                    <div class="manga-info">
+                        <h3>عنوان المانغا الرابع</h3>
+                        <p class="author">المؤلف: فنان المانغا</p>
+                        <p class="description">وصف قصير للمانغا يظهر هنا...</p>
+                        <div class="manga-footer">
+                            <span class="chapters">الفصول: 120</span>
+                            <button class="read-btn">اقرأ الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manga Card 5 -->
+                <div class="manga-card">
+                    <div class="manga-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <span class="rating">⭐ 4.5</span>
+                    </div>
+                    <div class="manga-info">
+                        <h3>عنوان المانغا الخامس</h3>
+                        <p class="author">المؤلف: فنان المانغا</p>
+                        <p class="description">وصف قصير للمانغا يظهر هنا...</p>
+                        <div class="manga-footer">
+                            <span class="chapters">الفصول: 95</span>
+                            <button class="read-btn">اقرأ الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manga Card 6 -->
+                <div class="manga-card">
+                    <div class="manga-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <span class="rating">⭐ 4.9</span>
+                    </div>
+                    <div class="manga-info">
+                        <h3>عنوان المانغا السادس</h3>
+                        <p class="author">المؤلف: فنان المانغا</p>
+                        <p class="description">وصف قصير للمانغا يظهر هنا...</p>
+                        <div class="manga-footer">
+                            <span class="chapters">الفصول: 175</span>
+                            <button class="read-btn">اقرأ الآن</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories-section">
+        <div class="container">
+            <h2 class="section-title">التصنيفات</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>رومانسي</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-explosion"></i>
+                    <h3>أكشن</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-laugh"></i>
+                    <h3>كوميديا</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>نفسي</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-school"></i>
+                    <h3>مدرسي</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-ghost"></i>
+                    <h3>خيالي</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">عن الموقع</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        منصة <strong>OSM</strong> هي منصة عربية متخصصة في عالم المانغا، حيث نوفر لك أكبر مكتبة من سلاسل المانغا المترجمة بجودة عالية.
+                    </p>
+                    <p>
+                        نهدف إلى توفير تجربة قراءة ممتعة وسهلة للمحبين العرب، مع ضمان أفضل جودة للترجمة والصور.
+                    </p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>سلسلة مانغا</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10K+</h3>
+                            <p>فصل</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50K+</h3>
+                            <p>قارئ نشط</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>عن الموقع</h4>
+                    <ul>
+                        <li><a href="#">من نحن</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>المساعدة</h4>
+                    <ul>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">التواصل معنا</a></li>
+                        <li><a href="#">الإبلاغ عن مشكلة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تابعنا</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 OSM - منصة المانغا العربية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
